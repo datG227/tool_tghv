@@ -1,0 +1,7 @@
+adb.exe
+
+temp/
+output/
+
+__pycache__/
+*.pyc
